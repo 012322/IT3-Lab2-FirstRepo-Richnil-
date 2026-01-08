@@ -1,0 +1,1 @@
+# IT3-Lab2-FirstRepo-Richnil-
